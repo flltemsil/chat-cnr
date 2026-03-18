@@ -1,5 +1,6 @@
 
 import React, { useState, useRef, useEffect, useMemo } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { geminiService } from './services/geminiService';
 import { Message, ChatSession, ThemeColor, AppearanceMode } from './types';
 import MessageItem from './components/MessageItem';
@@ -1234,6 +1235,7 @@ const ChatApp: React.FC<ChatAppProps> = ({ user, setUser }) => {
       )}
 
       <audio ref={audioRef} className="hidden" />
+      <Analytics />
     </div>
   );
 };
